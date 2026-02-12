@@ -152,7 +152,7 @@ subroutine electron_photon_eos
               zbar = zbarxx * abar
 
               if( abs(ye(kkk)-zbarxx).gt.1.0d-13) then
-                 if(abs(ye(kkk)-zbarxx).le.0.01d0) then
+                 if(abs(ye(kkk)-zbarxx).le.0.015d0) then
                     zbarxx = ye(kkk)
                     zbar = zbarxx*abar
                  else

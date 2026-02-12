@@ -28,7 +28,7 @@ program eos_table_maker
   !!!!!!!!!!!!!!!!!!The following are EOS specific, update for your EOS
   !!!!!!!!!!!!!!!!!!It is currently formatted for Hempel Stellar Collapse format, no leptons, no lots of extra nuclei
 
-  initial_eos_table_name = "./original_tables/sfho_frdm_sc_v1.03.bin"
+  initial_eos_table_name = "/Users/salieri/data/eos-tables-hempel/sfho_frdm_iuf_converted.bin"
   Hempel = .true.
   Hempel_massfrac_reconstruction = .true.
   lump_into_np = .false.

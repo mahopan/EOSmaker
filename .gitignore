@@ -1,0 +1,8 @@
+# Build artifacts
+*.o
+*.mod
+eos_table
+electrons_photons.bin.dat
+
+# Generated tables (too large for git)
+*.h5
